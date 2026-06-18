@@ -1,0 +1,2 @@
+# No hay dependencias obligatorias externas para ejecutar el proyecto base.
+# Version recomendada: Python 3.10+
